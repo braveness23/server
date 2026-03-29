@@ -1,0 +1,10 @@
+{
+  "type": "music",
+  "domain": "wfmu",
+  "name": "WFMU",
+  "description": "WFMU freeform radio — live streams and the full show archive.",
+  "codeowners": ["@braveness23"],
+  "requirements": [],
+  "multi_instance": false,
+  "stage": "beta"
+}
